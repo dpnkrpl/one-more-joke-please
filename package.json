@@ -8,16 +8,16 @@
     "build": "webpack --mode=production --config config/webpack.config.js"
   },
   "devDependencies": {
-    "copy-webpack-plugin": "^6.3.2",
-    "css-loader": "^4.3.0",
+    "copy-webpack-plugin": "^14.0.0",
+    "css-loader": "^7.1.4",
     "file-loader": "^6.2.0",
-    "mini-css-extract-plugin": "^0.10.1",
+    "mini-css-extract-plugin": "^2.10.2",
     "size-plugin": "^2.0.1",
-    "webpack": "^4.44.2",
-    "webpack-cli": "^3.3.12",
+    "webpack": "^5.108.4",
+    "webpack-cli": "^7.2.1",
     "webpack-merge": "^5.4.0"
   },
   "dependencies": {
-    "nice-color-palettes": "^3.0.0"
+    "nice-color-palettes": "^4.0.0"
   }
 }
